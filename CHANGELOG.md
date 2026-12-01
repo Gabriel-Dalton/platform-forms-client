@@ -5,6 +5,25 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [4.33.0](https://github.com/cds-snc/platform-forms-client/compare/v4.32.0...v4.33.0) (2026-12-01)
+
+
+### Features
+
+* Migrate templates to strict v2 element schemas ([#8061](https://github.com/cds-snc/platform-forms-client/issues/8061)) ([81e71ce](https://github.com/cds-snc/platform-forms-client/commit/81e71ce57c159b4a8d61100586ee174a7648d6a4))
+* Surface form schema problems in the builder ([#8117](https://github.com/cds-snc/platform-forms-client/issues/8117)) ([b6ae9fe](https://github.com/cds-snc/platform-forms-client/commit/b6ae9fe337c4a42c9bae34010cc45ce8486b52b2))
+* Word Count for Text Areas ([#8215](https://github.com/cds-snc/platform-forms-client/issues/8215)) ([b3eef8a](https://github.com/cds-snc/platform-forms-client/commit/b3eef8a1dbf4775232cb1aeef73cf90a143bb928))
+
+
+### Bug Fixes
+
+* add logic to find option to scroll to option ([#8264](https://github.com/cds-snc/platform-forms-client/issues/8264)) ([783d812](https://github.com/cds-snc/platform-forms-client/commit/783d8123ffa06e33b76d645d54d63228d93e1ff8))
+
+
+### Miscellaneous Chores
+
+* update prettier ([#8263](https://github.com/cds-snc/platform-forms-client/issues/8263)) ([c9b0bfd](https://github.com/cds-snc/platform-forms-client/commit/c9b0bfdd428a0c78094432f87af17fa14cca6d41))
+
 ## [4.32.0](https://github.com/cds-snc/platform-forms-client/compare/v4.31.9...v4.32.0) (2026-12-01)
 
 
