@@ -6,6 +6,8 @@ import { SkipLink } from "@serverComponents/globals/SkipLink";
 // See: https://nextjs.org/docs/app/guides/migrating-to-cache-components
 export const instant = false;
 
+export const metadata = { title: "GC Forms - Formulaires GC" };
+
 export default async function Layout({ children }: { children: React.ReactNode }) {
   return (
     <div className="flex h-full flex-col">
