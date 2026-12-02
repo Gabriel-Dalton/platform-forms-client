@@ -1,5 +1,6 @@
 "use client";
 
+import { clearTemplateStore } from "@lib/store/utils";
 import Link from "next/link";
 import { useTranslation } from "@i18n/client";
 import { useParams } from "next/navigation";
@@ -18,6 +19,7 @@ export const NewFormButton = () => {
   return (
     <Link
       href={`/${language}/form-builder`}
+      onNavigate={clearTemplateStore}
       prefetch={false}
       className={containerClassName}
       aria-labelledby="create-new-form-text"
